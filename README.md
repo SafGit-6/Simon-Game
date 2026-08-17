@@ -1,4 +1,4 @@
-Simon Game
+THis change was made by Sami not Simon Game
 
 A web-based implementation of the classic Simon Game, built with HTML, CSS, and JavaScript.
 
